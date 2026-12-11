@@ -42,3 +42,4 @@ next-env.d.ts
 
 # ai agent instructions
 GEMINI.md
+/.agents/
